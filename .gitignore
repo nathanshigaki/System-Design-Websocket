@@ -1,6 +1,9 @@
 node_modules/
 .agents/
 .taste-skill/
+skills-lock.json
+docs/relatorio-ava.*
+docs/roteiro-apresentacao-10min.*
 .env
 *.log
 .DS_Store
